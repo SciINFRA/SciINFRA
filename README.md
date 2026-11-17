@@ -43,3 +43,4 @@ Its scope is scientific infrastructure, AI, machine learning, research environme
 ---
 
 Status: Foundational repository.
+[![OpenRepos](https://img.shields.io/endpoint?url=https://openrepos.org/status/your-project.openrepos.org.json&style=flat-square)](https://your-project.openrepos.org/)
