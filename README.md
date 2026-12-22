@@ -37,9 +37,17 @@ Its scope is scientific infrastructure, AI, machine learning, research environme
 ---
 
 ### OpenRepos
-SciINFRA is registered for the `scinfra.openrepos.org` subdomain. Once the OpenRepos registration is approved and GitHub Pages is enabled for this repository, the address will resolve to the hosted project.
+
+The requested `scinfra.openrepos.org` claim is **pending maintainer review**. DNS provisioning occurs only after the registration pull request is approved and merged. GitHub Pages hosting must also be enabled and verified before the domain can be considered live.
 
 [![OpenRepos](https://img.shields.io/endpoint?url=https://openrepos.org/status/scinfra.openrepos.org.json&style=flat-square)](https://scinfra.openrepos.org/)
 
 ---
+
+### License
+
+The contents of this repository are licensed under the [MIT License](./LICENSE). This license applies only to the contents of this SciINFRA repository and does not grant rights to unrelated projects, repositories, or intellectual property.
+
+---
+
 Status: Foundational repository.
